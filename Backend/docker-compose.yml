@@ -5,7 +5,7 @@
 name: ignition-backend
 services:
   ignition:
-    image: inductiveautomation/ignition:8.3.10
+    image: inductiveautomation/ignition:8.3.11
     container_name: ignition-backend
     hostname: ignition-backend
     restart: unless-stopped
