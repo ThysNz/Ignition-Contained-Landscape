@@ -8,7 +8,7 @@ browser-based Tools desktop, SQL Server and MongoDB, all on one shared Docker ne
 ```
 D:\ignition\
   Frontend\   Ignition 8.1.55 gateway   (container: ignition-frontend)
-  Backend\    Ignition 8.3.10 gateway   (container: ignition-backend)
+  Backend\    Ignition 8.3.11 gateway   (container: ignition-backend)
   Tools\      Browser Linux desktop     (container: ignition-tools) - draw.io + Designer Launcher
   SQL\        SQL Server 2022 Developer (container: mssql)
   MongoDB\    MongoDB 7                 (container: mongo)

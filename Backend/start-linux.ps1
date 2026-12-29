@@ -1,4 +1,4 @@
-# Starts the Linux-container Ignition 8.3.10 gateway; output is logged to start.log
+# Starts the Linux-container Ignition 8.3.11 gateway; output is logged to start.log
 Set-Location $PSScriptRoot
 $log = Join-Path $PSScriptRoot 'start.log'
 "=== $(Get-Date) ===" | Out-File $log

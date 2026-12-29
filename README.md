@@ -6,7 +6,7 @@ a browser-based tools desktop, SQL Server and MongoDB, all on one shared network
 | Folder | What it runs | Container | Host ports |
 |---|---|---|---|
 | `Frontend/` | Ignition 8.1.55 gateway | `ignition-frontend` | 8088, 8043, 8060 |
-| `Backend/` | Ignition 8.3.10 gateway | `ignition-backend` | 9088, 9043, 9060 |
+| `Backend/` | Ignition 8.3.11 gateway | `ignition-backend` | 9088, 9043, 9060 |
 | `Tools/` | Linux desktop in the browser (draw.io, Designer Launcher) | `ignition-tools` | 3000, 3001 |
 | `SQL/` | SQL Server 2022 Developer | `mssql` | 1433 |
 | `MongoDB/` | MongoDB 7 | `mongo` | 27017 |

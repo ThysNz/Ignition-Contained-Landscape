@@ -56,7 +56,7 @@ Inside the desktop:
 
 1. Open the web browser (Applications menu → Internet).
 2. Go to a gateway:
-   - 8.3.10 Backend: `http://host.docker.internal:9088`
+   - 8.3.11 Backend: `http://host.docker.internal:9088`
    - 8.1.55 Frontend: `http://host.docker.internal:8088`
 3. On the gateway home page click **Download Designer Launcher** → choose **Linux**.
 4. Open a terminal (Applications menu → System → Terminal) and run:
@@ -96,7 +96,7 @@ Add lines to the `RUN` step in the `Dockerfile` (e.g. `apt-get install -y code` 
 | Container | Purpose | URL |
 |---|---|---|
 | `ignition-frontend` | Ignition 8.1.55 gateway | <http://localhost:8088> |
-| `ignition-backend` | Ignition 8.3.10 gateway | <http://localhost:9088> |
+| `ignition-backend` | Ignition 8.3.11 gateway | <http://localhost:9088> |
 | `ignition-tools` | Browser desktop: Designer + draw.io | <https://localhost:3001> |
 
 ## 9. Troubleshooting

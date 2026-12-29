@@ -1,4 +1,4 @@
-# Ignition 8.3.10 in Docker (Linux container) — Step-by-Step Guide
+# Ignition 8.3.11 in Docker (Linux container) — Step-by-Step Guide
 
 Folder: `D:\ignition\Backend`
 Gateway URL: <http://localhost:9088>
@@ -44,7 +44,7 @@ cd D:\ignition\Backend
 ```powershell
 docker compose up -d
 ```
-*Purpose:* downloads the `inductiveautomation/ignition:8.3.10` image (first time only), creates the container and starts it.
+*Purpose:* downloads the `inductiveautomation/ignition:8.3.11` image (first time only), creates the container and starts it.
 `-d` (detached) runs it in the background so you get your prompt back.
 
 **Alternative:** `powershell -ExecutionPolicy Bypass -File .\start-linux.ps1` does the same, waits 60 s and saves everything to `start.log`.
@@ -109,7 +109,7 @@ You can also start/stop the container from the **Containers** tab in Docker Desk
 |---|---|
 | `docker compose down` | Removes the container. **Data is kept** in the volume; `docker compose up -d` brings it back as it was. |
 | `docker compose down -v` | Removes the container **and deletes all gateway data** (projects, tags, settings). Factory reset — back up first! |
-| `docker image rm inductiveautomation/ignition:8.3.10` | Deletes the downloaded image (~1–2 GB) after a `down`. |
+| `docker image rm inductiveautomation/ignition:8.3.11` | Deletes the downloaded image (~1–2 GB) after a `down`. |
 
 ---
 
@@ -127,7 +127,7 @@ Common changes:
 - **Only allow access from this PC:** change `"9088:8088"` to `"127.0.0.1:9088:8088"` (same for 9043/9060).
 - **More memory:** change `-m 2048` to e.g. `-m 4096` (MB).
 - **Different port on your PC:** `"9188:8088"` → gateway at <http://localhost:9188>.
-- **Upgrade Ignition:** change the image tag (e.g. `8.3.11`) — **take a backup first**.
+- **Upgrade Ignition:** change the image tag to the newer version (check https://hub.docker.com/r/inductiveautomation/ignition/tags) — **take a backup first**.
 
 ---
 
@@ -148,7 +148,7 @@ Common changes:
 
 | | Frontend | Backend |
 |---|---|---|
-| Version | 8.1.55 | 8.3.10 |
+| Version | 8.1.55 | 8.3.11 |
 | Folder | `D:\ignition\Frontend` | `D:\ignition\Backend` |
 | Container | `ignition-frontend` | `ignition-backend` |
 | Web UI | <http://localhost:8088> | <http://localhost:9088> |
